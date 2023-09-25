@@ -1,3 +1,4 @@
 Welcome to the Riff.CC Lab documentation.
 
-* Core services: DNS, DHCP, PXE + Machine Provisioning, Core HAProxy
+# Getting access
+For access to the Riff.CC Lab, talk to a Riff.CC Staffer such as Wings.
